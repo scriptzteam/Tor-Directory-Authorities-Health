@@ -2,25 +2,25 @@
 
 Automated status monitor tracking health, reachability, country origin, bandwidth, and response latencies of official **Tor Directory Authorities**.
 
-- **Last Checked:** 2026-11-29 03:08:34 UTC
+- **Last Checked:** 2026-11-29 12:20:41 UTC
 - **Total Authorities Tracked:** 10
 - **Online / Responding:** 10 / 10
-- **Total Advertised Bandwidth:** 16.65 MB/s
+- **Total Advertised Bandwidth:** 15.96 MB/s
 
 ## 📊 Live Directory Authority Status
 
 | Nickname | Address & Port | Country | Bandwidth | Status | Latency |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `faravahar` | `216.218.219.41:443` | US | 16.04 MB/s | 🟢 Online (TCP) | 55 ms |
-| `Serge` | `66.111.2.131:9001` | US | 0.10 MB/s | 🟢 Online (TCP) | 30 ms |
-| `dannenberg` | `193.23.244.244:443` | DE | 0.10 MB/s | 🟢 Online (TCP) | 121 ms |
-| `sekhmet` | `204.13.164.118:443` | US | 0.10 MB/s | 🟢 Online (TCP) | 59 ms |
-| `dizum` | `45.66.35.11:443` | NL | 0.09 MB/s | 🟢 Online (TCP) | 108 ms |
-| `tor26` | `217.196.147.77:443` | AT | 0.07 MB/s | 🟢 Online (TCP) | 124 ms |
-| `maatuska` | `91.223.231.13:80` | SE | 0.05 MB/s | 🟢 Online (TCP) | 124 ms |
+| `faravahar` | `216.218.219.41:443` | US | 15.34 MB/s | 🟢 Online (TCP) | 70 ms |
+| `Serge` | `66.111.2.131:9001` | US | 0.10 MB/s | 🟢 Online (TCP) | 13 ms |
+| `dannenberg` | `193.23.244.244:443` | DE | 0.10 MB/s | 🟢 Online (TCP) | 104 ms |
+| `sekhmet` | `204.13.164.118:443` | US | 0.10 MB/s | 🟢 Online (TCP) | 78 ms |
+| `dizum` | `45.66.35.11:443` | NL | 0.09 MB/s | 🟢 Online (TCP) | 88 ms |
+| `tor26` | `217.196.147.77:443` | AT | 0.07 MB/s | 🟢 Online (TCP) | 112 ms |
+| `maatuska` | `91.223.231.13:80` | SE | 0.05 MB/s | 🟢 Online (TCP) | 108 ms |
 | `gabelmoo` | `131.188.40.189:443` | DE | 0.04 MB/s | 🟢 Online (TCP) | 115 ms |
-| `moria1` | `128.31.0.39:9201` | US | 0.04 MB/s | 🟢 Online (TCP) | 32 ms |
-| `longclaw` | `199.58.81.140:443` | CA | 0.04 MB/s | 🟢 Online (TCP) | 29 ms |
+| `moria1` | `128.31.0.39:9201` | US | 0.04 MB/s | 🟢 Online (TCP) | 18 ms |
+| `longclaw` | `199.58.81.140:443` | CA | 0.04 MB/s | 🟢 Online (TCP) | 20 ms |
 
 
 ---
